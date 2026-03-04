@@ -134,15 +134,15 @@ function buildAnis(tuningAnis, fallbackAnis, inject = {}) {
   return out;
 }
 
-// --- fallback anis (from your monolith) --- // Adjust player positions
+// --- fallback anis (from your monolith) --- // not working
 function defaultPlayerAnis() {
   return {
-    idle: { row: 2, frames: 1, frameDelay: 10 },
+    idle: { row: 0, frames: 7, frameDelay: 1, frame: 0 },
     run: { row: 1, frames: 6, frameDelay: 7 },
-    jump: { row: 2, frames: 3, frameDelay: Infinity, frame: 0 },
-    attack: { row: 3, frames: 6, frameDelay: 2 },
-    hurtPose: { row: 5, frames: 4, frameDelay: Infinity },
-    death: { row: 5, frames: 4, frameDelay: 16 },
+    jump: { row: 7, frames: 9, frameDelay: Infinity, frame: 0 },
+    attack: { row: 6, frames: 14, frameDelay: 2 },
+    hurtPose: { row: 7, frames: 9, frameDelay: Infinity },
+    death: { row: 9, frames: 6, frameDelay: 16 },
   };
 }
 

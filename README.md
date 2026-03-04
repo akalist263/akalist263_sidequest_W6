@@ -48,7 +48,7 @@ the in-programmed citations
 Note: the ACM website did not have proper citations listed for images so I went based off of the video example. https://www.acm.org/publications/authors/reference-formatting
 
 [1] Bagzie. July 18, 2014. Bat Sprite. Sprite Sheet. https://opengameart.org/content/bat-sprite
-[3] Skoam. July 21, 2014. Fumiko Complete Charset. Sprite Sheet. https://opengameart.org/content/fumiko-complete-charset
 [2] Clint Bellanger. June 2, 2012. Animated Coins - coin_gold. Sprite Sheet. https://opengameart.org/content/animated-coins
+[3] January 10, 2023. Free Wizard Sprite Sheets Pixel Art. Sprite Sheet. https://craftpix.net/freebies/free-wizard-sprite-sheets-pixel-art/
 
 Disclaimer: Original code was taken from David Han's Week 6 example 5
