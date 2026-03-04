@@ -137,20 +137,27 @@ function buildAnis(tuningAnis, fallbackAnis, inject = {}) {
 // --- fallback anis (from your monolith) --- // not working
 function defaultPlayerAnis() {
   return {
-    idle: { row: 0, frames: 7, frameDelay: 1, frame: 0 },
-    run: { row: 1, frames: 6, frameDelay: 7 },
-    jump: { row: 7, frames: 9, frameDelay: Infinity, frame: 0 },
-    attack: { row: 6, frames: 14, frameDelay: 2 },
-    hurtPose: { row: 7, frames: 9, frameDelay: Infinity },
-    death: { row: 9, frames: 6, frameDelay: 16 },
+    idle: { w: 125, h: 125, row: 0, frames: 1, frameDelay: 10 },
+    run: { w: 125, h: 125, row: 2, frames: 8, frameDelay: 7 },
+    jump: { w: 125, h: 125, row: 7, frames: 9, frameDelay: Infinity, frame: 0 },
+    attack: { w: 125, h: 125, row: 4, frames: 4, frameDelay: 2 },
+    hurtPose: { w: 125, h: 125, row: 7, frames: 9, frameDelay: Infinity },
+    death: { w: 125, h: 125, row: 9, frames: 6, frameDelay: 16 },
   };
 }
 
 function defaultBoarAnis() {
   return {
-    run: { row: 1, frames: 4, frameDelay: 3 },
-    throwPose: { row: 4, frames: 1, frameDelay: Infinity, frame: 0 },
-    death: { row: 5, frames: 4, frameDelay: 16 },
+    run: { w: 32, h: 32, row: 0, frames: 4, frameDelay: 3 },
+    throwPose: {
+      w: 32,
+      h: 32,
+      row: 1,
+      frames: 1,
+      frameDelay: Infinity,
+      frame: 0,
+    },
+    death: { w: 32, h: 32, row: 2, frames: 4, frameDelay: 16 },
   };
 }
 
