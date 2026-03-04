@@ -52,3 +52,4 @@ Note: the ACM website did not have proper citations listed for images so I went 
 [3] January 10, 2023. Free Wizard Sprite Sheets Pixel Art. Sprite Sheet. https://craftpix.net/freebies/free-wizard-sprite-sheets-pixel-art/
 
 Disclaimer: Original code was taken from David Han's Week 6 example 5
+Trouble shooting assistance from Dr. Karen Cochrane
