@@ -20,9 +20,9 @@ export async function loadAssets(levelPkg, tuningDoc) {
   // IMPORTANT:
   // loadImage() is "preload-safe" only if p5 is actually tracking it inside preload().
   // To make this robust even if your boot flow uses async/await, we wrap loadImage in a Promise.
-  const playerImg = await loadImageAsync("assets/playerSpriteSheet.png");
-  const boarImg = await loadImageAsync("assets/batSpriteSheet.png");
-  const leafImg = await loadImageAsync("assets/goldCoinSpriteSheet.png");
+  const playerImg = await loadImageAsync("assets/playerSpriteSheet.png"); // [3]
+  const boarImg = await loadImageAsync("assets/batSpriteSheet.png"); // [1]
+  const leafImg = await loadImageAsync("assets/goldCoinSpriteSheet.png"); // [2]
   const fireImg = await loadImageAsync("assets/fireSpriteSheet.png");
 
   const groundTileImg = await loadImageAsync("assets/groundTile.png");
@@ -134,7 +134,7 @@ function buildAnis(tuningAnis, fallbackAnis, inject = {}) {
   return out;
 }
 
-// --- fallback anis (from your monolith) ---
+// --- fallback anis (from your monolith) --- // Adjust player positions
 function defaultPlayerAnis() {
   return {
     idle: { row: 2, frames: 1, frameDelay: 10 },
