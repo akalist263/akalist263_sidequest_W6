@@ -52,4 +52,5 @@ Note: the ACM website did not have proper citations listed for images so I went 
 [3] January 10, 2023. Free Wizard Sprite Sheets Pixel Art. Sprite Sheet. https://craftpix.net/freebies/free-wizard-sprite-sheets-pixel-art/
 
 Disclaimer: Original code was taken from David Han's Week 6 example 5
-Trouble shooting assistance from Dr. Karen Cochrane
+Trouble shooting assistance from Dr. Karen Cochrane.
+I wasn't able to figure out how to fix the sprite sheets and I had a lot of trouble finding the proper sizes. I know this isn't at all complete but this is the best I could do without losing my mind.
